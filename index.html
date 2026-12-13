@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f5">
+  <meta name="description" content="Thoughtfully crafted wigs and hair systems for every version of you. Discover discreet, confident hair at Loom & Luster.">
+  <title>Loom & Luster — Hair, Made Personal</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little more you, in every detail. <a href="#shop">Discover the collection <span aria-hidden="true">→</span></a></div>
+
+  <header class="site-header">
+    <button class="icon-button mobile-menu-button" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span class="menu-icon"></span>
+    </button>
+
+    <a class="wordmark" href="#home" aria-label="Loom and Luster home">loom <span>&</span> luster</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a>
+      <a href="#shop" data-gender="women">For women</a>
+      <a href="#shop" data-gender="men">For men</a>
+      <a href="#story">Our story</a>
+      <a href="#lookbook">The journal</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button search-button" id="searchToggle" aria-label="Search products">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="m16 16 5 5"></path>
+        </svg>
+      </button>
+      <button class="icon-button cart-trigger" id="cartOpen" aria-label="Open shopping bag">
+        Bag <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=2200&q=88" alt="Confident woman with long, natural-looking hair">
+      <div class="hero-shade"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow light">A more personal kind of hair</p>
+        <h1>Feel like<br>yourself.<br><em>Only more so.</em></h1>
+        <p>Beautifully considered hairpieces, made for the life you live and the person you are.</p>
+
+        <div class="hero-actions">
+          <a class="button button-light" href="#shop" data-gender="women">Shop women <span>↗</span></a>
+          <a class="button button-outline-light" href="#shop" data-gender="men">Shop men <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-caption">
+        <span>01 — The everyday edit</span>
+        <span>Made to feel like you</span>
+      </div>
+      <a class="hero-scroll" href="#shop" aria-label="Scroll to shop">↓</a>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">Good hair days, on your terms</p>
+      <h2>Considered hair.<br><em>Considered you.</em></h2>
+      <p class="intro-copy">A great hairpiece doesn't change who you are. It lets you show up as yourself—with ease, with confidence, and with one less thing to think about.</p>
+      <a class="text-link" href="#story">A little about us <span>→</span></a>
+    </section>
+
+    <section class="category-section section-wrap">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Find your starting point</p>
+          <h2>Hair for <em>every you.</em></h2>
+        </div>
+        <a class="text-link" href="#shop">Explore everything <span>→</span></a>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card category-women" href="#shop" data-gender="women">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=82" alt="Woman wearing flowing natural hair">
+          <span class="category-label">
+            <small>01 / THE WOMEN'S COLLECTION</small>
+            <strong>Find your fit</strong>
+            <span>Explore wigs <b>↗</b></span>
+          </span>
+        </a>
+
+        <a class="category-card category-men" href="#shop" data-gender="men">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=82" alt="Man with a natural-looking hair system">
+          <span class="category-label">
+            <small>02 / THE MEN'S COLLECTION</small>
+            <strong>Just like you</strong>
+            <span>Explore hair systems <b>↗</b></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="bestsellers section-wrap" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A few customer favorites</p>
+          <h2>Well loved, <em>for a reason.</em></h2>
+        </div>
+        <span class="product-total" id="productTotal"></span>
+      </div>
+
+      <div class="shop-tools">
+        <div class="filter-chips" aria-label="Filter products by category">
+          <button class="filter-chip active" data-category="all">All pieces</button>
+          <button class="filter-chip" data-category="women">Women's wigs</button>
+          <button class="filter-chip" data-category="men">Men's Hair Systems &amp; Toupees</button>
+          <button class="filter-chip" data-category="lace">Lace front</button>
+          <button class="filter-chip" data-category="full">Full cap</button>
+          <button class="filter-chip" data-category="human">Human hair</button>
+          <button class="filter-chip" data-category="synthetic">Synthetic</button>
+        </div>
+
+        <div class="attribute-filters">
+          <label>Length
+            <select id="lengthFilter">
+              <option value="">All lengths</option>
+              <option value="short">Short</option>
+              <option value="medium">Medium</option>
+              <option value="long">Long</option>
+            </select>
+          </label>
+
+          <label>Texture
+            <select id="textureFilter">
+              <option value="">All textures</option>
+              <option value="straight">Straight</option>
+              <option value="wave">Wave</option>
+              <option value="curl">Curl</option>
+            </select>
+          </label>
+
+          <label>Cap size
+            <select id="sizeFilter">
+              <option value="">All sizes</option>
+              <option value="petite">Petite</option>
+              <option value="average">Average</option>
+              <option value="large">Large</option>
+            </select>
+          </label>
+
+          <label>Shade
+            <select id="shadeFilter">
+              <option value="">All shades</option>
+              <option value="espresso">Espresso</option>
+              <option value="chestnut">Chestnut</option>
+              <option value="honey">Honey blonde</option>
+              <option value="salt">Salt &amp; pepper</option>
+            </select>
+          </label>
+
+          <label class="sort-label">Sort
+            <select id="sortFilter">
+              <option value="featured">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No pieces match those filters. Try a different combination.</p>
+    </section>
+
+    <section class="film-section">
+      <div class="film-image playing" id="filmFrame">
+        <video class="film-video" id="filmVideo" autoplay muted loop playsinline
+          poster="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=88"
+          aria-label="Loom and Luster hair movement and styling showcase">
+          <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="film-overlay"></div>
+
+        <div class="film-content">
+          <p class="eyebrow light">The little things make the difference</p>
+          <h2>Movement that<br><em>feels like yours.</em></h2>
+          <p>Real texture. Thoughtful construction. A hairline that feels like a secret.</p>
+
+          <div class="film-controls">
+            <button class="round-control" id="filmPlay" aria-label="Pause showcase">Ⅱ</button>
+            <button class="round-control" id="filmSound" aria-label="Unmute showcase">◖</button>
+            <span id="filmStatus">A closer look · 00:18</span>
+          </div>
+        </div>
+
+        <div class="film-credit">THE LOOM &amp; LUSTER FILM — 01</div>
+      </div>
+    </section>
+
+    <section class="trust-bar section-wrap" aria-label="Our promises">
+      <div>
+        <span class="trust-icon">◇</span>
+        <p><strong>Discreet, always</strong><small>Thoughtful, unmarked packaging</small></p>
+      </div>
+      <div>
+        <span class="trust-icon">⌁</span>
+        <p><strong>Wherever you are</strong><small>Worldwide shipping available</small></p>
+      </div>
+      <div>
+        <span class="trust-icon">↺</span>
+        <p><strong>Room to decide</strong><small>30-day returns, made simple</small></p>
+      </div>
+      <div>
+        <span class="trust-icon">✳</span>
+        <p><strong>Made with care</strong><small>100% ethically sourced options</small></p>
+      </div>
+    </section>
+
+    <section class="product-feature section-wrap" id="productDetail">
+      <div class="detail-gallery">
+        <div class="gallery-main">
+          <img id="detailImage" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85" alt="The Solace lace-front wig">
+        </div>
+
+        <div class="gallery-thumbs">
+          <button class="gallery-thumb selected" data-image="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85" aria-label="View front">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=220&q=70" alt="">
+          </button>
+
+          <button class="gallery-thumb" data-image="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1100&q=85" aria-label="View side">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=220&q=70" alt="">
+          </button>
+
+          <button class="gallery-thumb" data-image="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85" aria-label="View back">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=220&q=70" alt="">
+          </button>
+
+          <button class="gallery-thumb cap-thumb" data-image="cap-interior.svg" aria-label="View cap interior">
+            <img src="cap-interior.svg" alt="">
+          </button>
+        </div>
+
+        <div class="detail-video">
+          <video controls muted playsinline preload="none"
+            poster="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=82"
+            aria-label="Watch The Solace lace front product demo">
+            <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <span>THE SOLACE · A CLOSER LOOK</span>
+        </div>
+      </div>
+
+      <div class="detail-copy">
+        <p class="eyebrow">The signature collection</p>
+        <h2 id="detailTitle">The Solace<br><em>Lace Front</em></h2>
+        <div class="detail-rating">★★★★★ <span>4.9 · 128 reviews</span></div>
+        <p class="detail-price" id="detailPrice">$389.00 <small>USD</small></p>
+        <p class="detail-description">A soft, natural-looking lace hairline and airy construction that moves beautifully, from your first coffee to your last plan.</p>
+
+        <label class="option-heading">Shade <span id="selectedShade">Espresso</span></label>
+
+        <div class="shade-options">
+          <button class="shade-swatch selected" style="--swatch:#33251f" aria-label="Espresso" data-shade="Espresso"></button>
+          <button class="shade-swatch" style="--swatch:#694a38" aria-label="Chestnut" data-shade="Chestnut"></button>
+          <button class="shade-swatch" style="--swatch:#bd986c" aria-label="Honey blonde" data-shade="Honey blonde"></button>
+          <button class="shade-swatch" style="--swatch:#a9a39a" aria-label="Salt and pepper" data-shade="Salt &amp; pepper"></button>
+        </div>
+
+        <div class="detail-selectors">
+          <label>Length
+            <select id="detailLength">
+              <option>16 inches</option>
+              <option>20 inches</option>
+              <option>24 inches</option>
+            </select>
+          </label>
+
+          <label>Density
+            <select id="detailDensity">
+              <option>Natural · 130%</option>
+              <option>Full · 150%</option>
+              <option>Extra full · 180%</option>
+            </select>
+          </label>
+
+          <label>Cap size
+            <select id="detailSize">
+              <option>Average</option>
+              <option>Petite</option>
+              <option>Large</option>
+            </select>
+          </label>
+        </div>
+
+        <button class="button button-dark detail-add" id="detailAdd">Add to bag — $389.00</button>
+        <p class="detail-shipping">Complimentary shipping on orders over $150</p>
+
+        <div class="detail-accordions">
+          <details>
+            <summary>Thoughtful care, made simple</summary>
+            <p>Wash gently in cool water with sulfate-free shampoo. Condition from mid-length to ends, detangle with a wide-tooth comb, and air dry on a stand.</p>
+          </details>
+
+          <details>
+            <summary>Find your cap size</summary>
+            <p>Measure around your hairline, behind your ears, and across the nape. Petite: 20–21 in · Average: 21.5–22.5 in · Large: 23–24 in. Between sizes? Choose the smaller size for a secure fit.</p>
+          </details>
+
+          <details>
+            <summary>Notes from our customers</summary>
+            <p>“The most natural piece I’ve ever worn. It feels like it was made just for me.” — Emily R. ★★★★★</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-photo">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=82" alt="The Loom and Luster team working together in their studio">
+      </div>
+
+      <div class="story-copy">
+        <p class="eyebrow">A little about us</p>
+        <h2>Made with intention.<br><em>Worn your way.</em></h2>
+        <p>We started Loom &amp; Luster with a simple belief: the right hair should feel like yours. Not a disguise. Not a compromise. Just thoughtful, beautiful craftsmanship that gives you one less reason to hold back.</p>
+        <p>We partner with carefully vetted suppliers, prioritize ethically sourced human hair, and work with skilled makers who understand the difference a well-made hairline can make. Every detail is considered, so wearing it feels effortless.</p>
+        <a class="text-link" href="#contact">Get to know us <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="lookbook section-wrap" id="lookbook">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A little know-how, a lot of confidence</p>
+          <h2>The good hair <em>journal.</em></h2>
+        </div>
+        <a class="text-link" href="#lookbook-grid">All stories <span>→</span></a>
+      </div>
+
+      <div class="lookbook-filters">
+        <button class="look-filter active" data-look="all">Everything</button>
+        <button class="look-filter" data-look="install">The perfect fit</button>
+        <button class="look-filter" data-look="care">Care &amp; keeping</button>
+        <button class="look-filter" data-look="stories">Real stories</button>
+      </div>
+
+      <div class="lookbook-grid" id="lookbook-grid">
+        <article class="look-card" data-type="install">
+          <div class="look-image">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Styling a natural lace-front hairline">
+            <button class="video-play" aria-label="Play video: A natural lace install">▶</button>
+          </div>
+          <p class="eyebrow">THE PERFECT FIT · 06 MIN</p>
+          <h3>A softer, simpler lace install</h3>
+        </article>
+
+        <article class="look-card" data-type="install">
+          <div class="look-image">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Finding a comfortable, secure fit">
+            <button class="video-play" aria-label="Play video: Measure for your best fit">▶</button>
+          </div>
+          <p class="eyebrow">THE PERFECT FIT · 04 MIN</p>
+          <h3>Measure once. Feel the difference.</h3>
+        </article>
+
+        <article class="look-card" data-type="care">
+          <div class="look-image">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=80" alt="Gentle hair care and maintenance">
+            <button class="video-play" aria-label="Play video: Wash day, the gentle way">▶</button>
+          </div>
+          <p class="eyebrow">CARE &amp; KEEPING · 08 MIN</p>
+          <h3>Wash day, the gentle way</h3>
+        </article>
+
+        <article class="look-card" data-type="stories">
+          <div class="look-image">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="A customer sharing his before and after">
+            <button class="video-play" aria-label="Play video: A little more like me">▶</button>
+          </div>
+          <p class="eyebrow">REAL STORIES · 03 MIN</p>
+          <h3>“A little more like me.”</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonial-section">
+      <p class="eyebrow light">A note from the mirror</p>
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>“I put it on, looked in the mirror, and just felt like <em>me</em> again. That’s the whole thing.”</blockquote>
+      <p class="testimonial-byline">JORDAN M. · VERIFIED CUSTOMER</p>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-heading">
+        <p class="eyebrow">Here when you need us</p>
+        <h2>Let's find your<br><em>right hair.</em></h2>
+        <p>Shade matching, custom orders, or just a question. Real people, happy to help.</p>
+
+        <div class="contact-details">
+          <p><small>WRITE TO US</small><a href="mailto:hello@loomandluster.com">hello@loomandluster.com</a></p>
+          <p><small>CALL OR WHATSAPP</small><a href="tel:+18005550184">+1 (800) 555-0184</a></p>
+          <p><small>WHEN WE'RE HERE</small><span>Mon–Fri, 9am–6pm ET</span></p>
+        </div>
+      </div>
+
+      <form class="support-form" id="supportForm">
+        <h3>Send a little note</h3>
+
+        <div class="form-row">
+          <label>Your name
+            <input name="name" required placeholder="Name">
+          </label>
+
+          <label>Email address
+            <input name="email" type="email" required placeholder="you@example.com">
+          </label>
+        </div>
+
+        <label>What can we help with?
+          <select name="topic">
+            <option>Shade-matching help</option>
+            <option>Custom order</option>
+            <option>Wholesale enquiry</option>
+            <option>Something else</option>
+          </select>
+        </label>
+
+        <label>Your message
+          <textarea name="message" rows="4" required placeholder="Tell us a little more..."></textarea>
+        </label>
+
+        <button class="button button-dark" type="submit">Send your note <span>→</span></button>
+        <p class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="faq-section section-wrap" id="faq">
+      <div>
+        <p class="eyebrow">The useful details</p>
+        <h2>A few things<br><em>you might wonder.</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>How discreet is the packaging?</summary>
+          <p>Every order arrives in simple, unmarked outer packaging. The good stuff is just for you.</p>
+        </details>
+
+        <details>
+          <summary>Can I return a piece if it isn't quite right?</summary>
+          <p>Yes. Unworn pieces can be returned within 30 days. Contact our team and we'll help make it simple.</p>
+        </details>
+
+        <details>
+          <summary>How do I find my shade?</summary>
+          <p>Send us a note in the form above with a natural-light photo and the piece you're considering. We'll help you find your closest match.</p>
+        </details>
+
+        <details>
+          <summary>Do you ship internationally?</summary>
+          <p>We ship worldwide. Shipping options and delivery estimates are shown at checkout.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="review-section section-wrap" id="reviews">
+      <div>
+        <p class="eyebrow">Your words matter</p>
+        <h2>A note from <em>you.</em></h2>
+        <p>Every story helps someone else feel a little more at home in their hair.</p>
+      </div>
+
+      <form class="review-form" id="reviewForm">
+        <div class="form-row">
+          <label>Name
+            <input name="reviewer" required placeholder="Name">
+          </label>
+
+          <label>Email
+            <input name="email" type="email" required placeholder="you@example.com">
+          </label>
+        </div>
+
+        <label>Product purchased
+          <select name="product" required>
+            <option value="">Choose a piece</option>
+            <option>The Solace Lace Front</option>
+            <option>The Sunday Soft Wave</option>
+            <option>The Form Men's System</option>
+          </select>
+        </label>
+
+        <div class="form-row">
+          <label>Star rating
+            <select name="rating" required>
+              <option value="">Choose a rating</option>
+              <option>5 — Loved it</option>
+              <option>4 — Really lovely</option>
+              <option>3 — It's nice</option>
+              <option>2 — Could be better</option>
+              <option>1 — Not for me</option>
+            </select>
+          </label>
+
+          <label>Fit &amp; comfort
+            <select name="fit" required>
+              <option value="">Choose one</option>
+              <option>Perfect fit</option>
+              <option>Comfortable all day</option>
+              <option>A little adjustment needed</option>
+              <option>Not quite right</option>
+            </select>
+          </label>
+        </div>
+
+        <label>Your review
+          <textarea name="review" rows="3" required placeholder="What would you tell a friend?"></textarea>
+        </label>
+
+        <label class="upload-label">Add a photo <span>(optional)</span>
+          <input type="file" name="photo" accept="image/*">
+        </label>
+
+        <button class="button button-dark" type="submit">Share your review <span>→</span></button>
+        <p class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <p class="eyebrow light">A good thing in your inbox</p>
+        <h2>Notes on hair, <em>and everything.</em></h2>
+        <p>New pieces, care tips, and little reminders that you look like you.</p>
+      </div>
+
+      <form id="newsletterForm">
+        <label for="newsletterEmail" class="visually-hidden">Email address</label>
+        <input id="newsletterEmail" type="email" required placeholder="Your email address">
+        <button type="submit">Count me in <span>→</span></button>
+        <p class="newsletter-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="wordmark footer-wordmark" href="#home">loom <span>&</span> luster</a>
+      <p>Hair, made personal.<br>Confidence, made yours.</p>
+
+      <div class="social-links">
+        <a href="#contact" aria-label="Instagram">ig</a>
+        <a href="#contact" aria-label="Pinterest">p</a>
+        <a href="#contact" aria-label="TikTok">tk</a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <small>EXPLORE</small>
+        <a href="#shop">Shop all</a>
+        <a href="#story">Our story</a>
+        <a href="#lookbook">The journal</a>
+        <a href="#productDetail">Size guide</a>
+      </div>
+
+      <div>
+        <small>HERE TO HELP</small>
+        <a href="#contact">Shipping &amp; returns</a>
+        <a href="#contact">Frequently asked questions</a>
+        <a href="#contact">Contact us</a>
+      </div>
+
+      <div>
+        <small>THE DETAILS</small>
+        <a href="#contact">Privacy policy</a>
+        <a href="#contact">Terms of service</a>
+        <a href="#contact">Ethical sourcing</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 Loom &amp; Luster. All rights reserved.</span>
+      <span>Made thoughtfully, for you.</span>
+      <span>USD $ · United States</span>
+    </div>
+  </footer>
+
+  <div class="drawer-scrim" id="drawerScrim"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">Your good hair days start here</p>
+        <h2>Your bag <span id="drawerCount">(0)</span></h2>
+      </div>
+      <button class="icon-button close-drawer" id="cartClose" aria-label="Close shopping bag">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-empty" id="cartEmpty">
+      <span>✳</span>
+      <p>Your bag is taking a little breather.</p>
+      <a href="#shop" id="continueShopping">Find something lovely <b>→</b></a>
+    </div>
+
+    <div class="cart-summary" id="cartSummary">
+      <p><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></p>
+      <p><span>Shipping estimate</span><span id="shippingEstimate">Calculated at checkout</span></p>
+      <small>Complimentary shipping on orders over $150.</small>
+      <button class="button button-dark checkout-button" id="checkoutOpen">
+        Continue to checkout <span>→</span>
+      </button>
+      <small class="secure-note">Secure, discreet checkout · All prices in USD</small>
+    </div>
+  </aside>
+
+  <div class="modal-scrim" id="checkoutScrim">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="icon-button modal-close" id="checkoutClose" aria-label="Close checkout">×</button>
+
+      <div id="checkoutContent">
+        <p class="eyebrow">Just a few details</p>
+        <h2 id="checkoutTitle">Your next good<br><em>hair day.</em></h2>
+        <p class="checkout-total">Order total <strong id="checkoutTotal">$0.00</strong></p>
+
+        <form id="checkoutForm">
+          <label>Email
+            <input type="email" required placeholder="you@example.com">
+          </label>
+
+          <label>Full name
+            <input required placeholder="Your name">
+          </label>
+
+          <label>Shipping address
+            <input required placeholder="Street address">
+          </label>
+
+          <div class="form-row">
+            <label>City
+              <input required placeholder="City">
+            </label>
+
+            <label>ZIP code
+              <input required placeholder="ZIP">
+            </label>
+          </div>
+
+          <label>Payment
+            <select>
+              <option>Mock payment · No charge</option>
+            </select>
+          </label>
+
+          <button class="button button-dark" type="submit">
+            Place mock order <span>→</span>
+          </button>
+
+          <small>This is a demo checkout. No payment will be collected.</small>
+        </form>
+      </div>
+
+      <div class="checkout-success" id="checkoutSuccess" hidden>
+        <span>✳</span>
+        <p class="eyebrow">Order received</p>
+        <h2>Here's to feeling<br><em>like you.</em></h2>
+        <p>Your demo order is confirmed. Thanks for being here.</p>
+        <button class="button button-dark" id="checkoutDone">Back to the good stuff</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
